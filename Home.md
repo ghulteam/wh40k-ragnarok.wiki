@@ -11,7 +11,7 @@ What was done so far? <br />
 
 I will try to add reasoning to everything I have done so far.
 
-The way Apocalypse works, we can never reach a completly balanced state; but you shouldn't feel bad for taking units or options. So these rules aim to increase the balance to a level where everything feels fine to play.
+The way Apocalypse works, we can never reach a completly balanced state; but you shouldn't feel bad for taking units or options. So these rules aim to increase the balance to a level where everything feels fine to play. <br />
 If there is anything that seems wrong or completly out of balance - do not hesitate to raise an [Issue](https://github.com/ghulteam/wh40k-ragnarok/issues)!
 
 Links to get the Files running - <br />
