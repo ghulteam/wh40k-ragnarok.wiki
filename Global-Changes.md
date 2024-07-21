@@ -1,0 +1,17 @@
+# Space Marine Wound change
+
+The new Version of the Space Marine Wound Style was adapted - First Born now match their Primaris cousins. This means, everything, that is based of Space Marines was recalulated with their new Wound number. The game still differentiates the profiles - usually by giving Primaris Marines better versions of the regular weapon Profiles (e.g. their Close Combat Weapons are A = x2 instead of A = User). <br />
+This changes alot of profiles, often doubling their wounds. It's hard to represent this with the PL system used by Apocalypse, but usually every Unit that was granted an increase in Wounds also had their PL increased. A couple of Marine units might be a bit undercosted now (or other units are overcosted in comparision). <br />
+In my opinion, the Chaos Marines were given some Seriously tanky Profiles because of this, since they still have their increased max model caps on alot of their tactical armored units. <br />
+If there are Units that are vastly undercosted - please provide Feedback!
+
+# Flamer Range change
+
+Another global change: Flamers are now 12" (or more) in range. No PLs were increased because of this; the biggest Side effect will be that all flamers can now be used after Deep Strike. 
+
+# Some Special Weapons are now Options
+
+This is a hard one to judge for me. Special Weapons were usually not added as Options to many Infantry Squads - their Tank counterparts were allowed to take them a Sponsons or someplace else. For Infantry these Upgrades usually means one guy drops their gun in favor of the bigger gun - the units weapons profiles don't get worse but they get another weapon profile (or ability) representing the upgrade. <br />
+With new units and races (Hello Votan) it gets really hard for me to judge what is only a special weapon, and what is a real heavy weapon. Some special Weapons (Flamers, Meltas) have profiles that could be represented without a problem in apocalypse (and are already on tanks) - other special Weapons like the Plasma Gun are usually too weak for themselves and should propably not varant a full 1PL points increase for the unit. In addition many Weapons and rules were simplified - A squad with 1 Bolt Pistol and 4 Bolt Guns will propably perform not too different compared to one with 1 Bolt Pistol, 3 Bolt Guns and a Plasma Gun. <br />
+So, what did I add? Propably some Votan Special Weapons and Melee Heavy Weapons. Some Squads may have one Weapon swapped to a Big Heavy Hammer - these Upgrades represent those. Mostly found on Chaos Space Marine variants, they usually provide a comparable Damage Output like a Heavy Weapon. To not have Units get too stuffed, they are added as an Option in place of Range Heavy Weapons; Increasing the Melee Damage Output of the unit. <br /> 
+If there are Options that you think should be a chooseable upgrade - like always please provide Feedback!
