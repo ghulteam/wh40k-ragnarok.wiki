@@ -3,8 +3,8 @@ I have tried to replicate said changes, providing an upgraded version of the old
 
 Named characters stay named characters - you can only include one version of them in your force.
 
-I have added the following Ascended Variants:
-Belakor Ascended
-Ghakhul Ascended
-Avatar of Khaine Ascended
-[Illuminor Szeras Ascended](https://github.com/ghulteam/wh40k-ragnarok/wiki/Illuminor-Szeras-Ascended)
+I have added the following Ascended Variants: <br />
+Belakor Ascended <br />
+Ghakhul Ascended <br />
+Avatar of Khaine Ascended <br />
+[Illuminor Szeras Ascended](https://github.com/ghulteam/wh40k-ragnarok/wiki/Illuminor-Szeras-Ascended) <br />
