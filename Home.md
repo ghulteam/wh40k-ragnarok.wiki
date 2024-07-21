@@ -11,7 +11,7 @@ What was done so far? <br />
 
 I will try to add reasoning to everything I have done so far.
 
-If there is anything that seems wrong or completly out of balance - do not hesitate to raise an Issue!
+If there is anything that seems wrong or completly out of balance - do not hesitate to raise an [Issue](https://github.com/ghulteam/wh40k-ragnarok/issues)!
 
 Links to get the Files running - <br />
 On Battlescribe: <br />
