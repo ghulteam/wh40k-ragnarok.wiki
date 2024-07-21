@@ -1,4 +1,4 @@
-Based off the Eightbound, same profile.
+Based off the [Eightbound](https://github.com/ghulteam/wh40k-ragnarok/wiki/Eightbound), same profile.
 
 1 More PL because they have 1 more rule: Roll to Fall-Back.
 
