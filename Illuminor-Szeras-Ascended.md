@@ -10,8 +10,3 @@ His other rules were kept the same and only one of his new Ability was added to 
 His anti-psyker aura was left out - the second upgrade and better profile feel fine already and anti-psyker abilities are hard to transfer to apocalypse as is. It was also removed from his 10th edition datasheet.
 
 His PL were upped to 9 PL - matching his 10th edition value.
-
-There were three changes done to Illuminor Szeras 
-1. Better Profile
-2. Increased Cost
-3. Added Special Ability: Atomic Energy Manipulator
