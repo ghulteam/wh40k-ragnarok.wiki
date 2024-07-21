@@ -1,6 +1,6 @@
 Moved from the Legion choice of CSM to its own Faction.
 
-## ### Units:
+## Units:
 
 ### HQ
 ### Troops
