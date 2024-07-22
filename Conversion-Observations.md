@@ -15,8 +15,8 @@ To check if the attacks are translated the right way, you have to check the char
 
 This might be the most problematic one. <br /> 
 A small blast marker equals roughly 3 wounds caused in normal play. A large blast marker equals roughly 5 wounds. <br />
-To check how good your SAP is, you have to check how likely you are to cause atleast 3 wounds to a Guardsman in normal play <br />
-To check how good your SAT is, you have to check how likely you are to cause atleast 3 wounds to a Tank(?). <br />
+To check how good your SAP is, you have to check how likely you are to cause atleast 3 wounds to a Guardsman (Tougness 3) in normal play <br />
+To check how good your SAT is, you have to check how likely you are to cause atleast 3 wounds to a Leman Russ (Toughness 8). <br />
 If a weapon is unable to deal 3 wounds to infantry, the SAP is lowered considerably. If a weapon is unable to deal 3 wounds total it usually is ommited. <br />
 
 ## Seargent Weapons
