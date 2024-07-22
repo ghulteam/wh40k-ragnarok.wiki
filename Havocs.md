@@ -11,4 +11,5 @@ Reaper Chaincannons have a relatively low range, but with A2 and the best SAP pr
 Maybe have Heavy Bolters match the Profile of Heavy Flamers (SAP 6+ / SAT 9+). This gives them a bigger anti Infantry focus. <br />
 For Chaincannons, you could increase their cost; trade their second attack for a really good SAP or give them a worse overall profile but stick to the A2. <br />
 If you go for the increased cost, you could even up their SAP to 5+. <br />
-Autocannons were always worse against Tanks than dedicated anti-tank weapons (Lascannons, Missile Launcer), and worse than dediced anti-infantry weapons (Heavy Bolters). Since they are supposed to cost the same as other Heavy weapons, one option could be to up them to Missile Launcher profile. Alternatively, you could place their profile between Missile Launchers and Lascannons.
+Autocannons were always worse against Tanks than dedicated anti-tank weapons (Lascannons, Missile Launcer), and worse than dediced anti-infantry weapons (Heavy Bolters). Since they are supposed to cost the same as other Heavy weapons, one option could be to up them to Missile Launcher profile. Alternatively, you could place their profile between Missile Launchers and Lascannons. <br />
+Another option could be to nerf Missile Launchers to 7+/8+ and give Autocannons their counterpart 8+/7+.
