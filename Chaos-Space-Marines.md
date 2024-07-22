@@ -6,6 +6,6 @@ Matching their 8th Edition rules, you may take up to 20 Marines in one Squad. Th
 
 They may take 1 Heavy Weapon in a 5 man squad and 2 Heavy Weapons in bigger Squads. <br />
 Their heavy Weapon Options feel unbalanced at the moment. <br />
-Thoughts about this at the Unit affected even more by this: Havocs.
+Thoughts about this at the Unit affected even more by this: [Havocs](https://github.com/ghulteam/wh40k-ragnarok/wiki/Havocs).
 
 At the moment, we only change their PL. To match their new Toughness, increased the PL to 5 per 5 models.
