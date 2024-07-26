@@ -20,3 +20,9 @@ If there are Options that you think should be a chooseable upgrade - like always
 
 Created a new Detachement for Transport choices. It follows the same limitations as the other Support detachements (like Patrol Detachements) and allows you to place the Transports for a Detachement (including stuff like Land Raiders, that are not Dedicated Transports) into its own Detachement. <br />
 This way transports don't have to stick around after dropping off their "cargo" and can either drive off or stay and provide fire support, without causing command issues for a Melee Detachement.
+
+# Mentor Abilities
+
+A couple of abilites allowed you to search your deck for a Command Asset once per game. Since we don't play with decks, these abilities were reworked. You may now (usually once per game) use a Command Asset for free. Could save you 1 CP, 2 CP or 3 CP, depending on how often you have used this Asset before this turn.
+At the same time, abilities that gave you Command Assets now usually give you Command Points. 
+Effects that increase your maximum hand size need to be changed still.
