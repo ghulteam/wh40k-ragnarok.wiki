@@ -4,4 +4,4 @@ They are Chainsword Chaos Space Marines with a faster movement, Deep Strike and 
 
 For some wierd reason they have a maximum model count of 15.
 
-For now, we go with 6PL per 5 models matching other "better" Marines.
+For now, we go with 6PL for the first 5 models and 5PL for every more 5 models. 
