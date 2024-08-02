@@ -39,7 +39,17 @@ Terminators also have the option to bring a Heavy Weapon - often a tad bit more 
 This usually means these weapons have 2 shots. We can differentiate these Weapons by having them cost 2 PL, compared to the 1 PL for the "weaker" variants available.<br />
 Available Terminator Heavy Weapons: <br />
 Heavy Flamer <br />
+See above - this is a normal Infantry class Heavy Weapon and will cost 1 PL.
 Plasma Cannon <br />
+?
 Reaper Autocannon <br />
+Apocalpyse Profile: Range 36" A 2 SAP 8+ SAT 8+ - <br />
+Suggested Profile: Range 36" A 2 SAP 7+ SAT 8+ - <br />
+Reason: Mirroring the changes we did to Autocannons.
 Cyclone Missile launcher <br />
+Apocalpyse Profile: Range 48" A 2 SAP 7+ SAT 7+ - <br />
+Suggested Profile: Range 48" A 2 SAP 8+ SAT 7+ - <br />
+Reason: Mirroring the changes we did to Missile Launchers.
 Assault Cannon <br />
+Apocalpyse Profile: Range 24" A 2 SAP 6+ SAT 8+ - <br />
+Reason: Feels solid as is. As with other 24" Heavy Weapons it has 1 more Stat in comparison.
