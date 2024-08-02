@@ -33,3 +33,13 @@ Plasma Cannon <br />
 Apocalypse Profile: Range 36" A1 SAP 7+ SAT 7+ Supercharge <br />
 Suggested Profile: ?
 Reason: Too good of a profile compared to the others.
+
+
+Terminators also have the option to bring a Heavy Weapon - often a tad bit more heavy than their infantry counterpart. <br />
+This usually means these weapons have 2 shots. We can differentiate these Weapons by having them cost 2 PL, compared to the 1 PL for the "weaker" variants available.<br />
+Available Terminator Heavy Weapons: <br />
+Heavy Flamer <br />
+Plasma Cannon <br />
+Reaper Autocannon <br />
+Cyclone Missile launcher <br />
+Assault Cannon <br />
