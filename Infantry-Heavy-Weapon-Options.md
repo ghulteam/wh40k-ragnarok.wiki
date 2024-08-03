@@ -13,6 +13,8 @@ Multi-Melta <br />
 Apocalpyse Profile: Range 24" A 1 SAP 10+ SAT 4+ - <br/>
 Reason: Multi-Melta also have a clear anti-vehicle use. They trade range for an even better anti-vehicle profile. <br />
 Grav-Cannon <br />
+Apocalpyse Profile: Range 24" A 1 SAP 8+ SAT 6+ - <br />
+Reason: Stat wise feels fine in comparison to Multi-Melta and Reaper Chaincannons. I think this needs something to differentiate them from other weapons<br />
 Autocannon <br />
 Apocalpyse Profile: Range 48" A 1 SAP 8+ SAT 8+ - <br />
 Suggested Profile: Range 48" A 1 SAP 7+ SAT 8+ - <br />
@@ -20,12 +22,14 @@ Reason: This allows the Autocannon to not be a worse Missile Launcher. <br />
 Heavy Bolter <br />
 Apocalpyse Profile: Range 36" A 1 SAP 7+ SAT 9+ - <br />
 Suggested Profile: Range 36" A 1 SAP 6+ SAT 9+ - <br />
-Reason: Another case of worse Missile Launcher. Increases their use against SAP targets and allows it to not bekome a worse Autocannon. <br />
+Reason: Another case of worse Missile Launcher. Increases their use against SAP targets and allows it to not become a worse Autocannon. <br />
 Reaper Chaincannon <br />
 Apocalypse Profile: Range 24" A 2 SAP 6+ SAT 10+ - <br />
 Suggested Profile: Range 24" A 1 SAP 4+ SAT 10+ - <br />
 Reason: With 2 A the damage output is far greater than any other option on this list. By removing the second shot, we can aim for a reverse Multi-Melta profile; same range but switched SAP and SAT. <br />
 Mortar <br />
+Apocalypse Profile: Range 48" A1 SAP 8+ SAT 10+ Barrage <br />
+Reason: Not sure about this Profile, Barrage gives you the ability to always shoot if something is in range. Has the worst stats in comparison. Maybe up its Range a bit to compensate further? <br />
 Heavy Flamer <br />
 Apocalypse Profile: Range 12" A 1 SAP 6+ SAT 9+ Inferno <br />
 Reason: Worse range than Heavy Bolters but Auto-hitting. With the Range increase for Flamers this might balance each other out. <br />
@@ -39,7 +43,7 @@ Terminators also have the option to bring a Heavy Weapon - often a tad bit more 
 This usually means these weapons have 2 shots. We can differentiate these Weapons by having them cost 2 PL, compared to the 1 PL for the "weaker" variants available.<br />
 Available Terminator Heavy Weapons: <br />
 Heavy Flamer <br />
-See above - this is a normal Infantry class Heavy Weapon and will cost 1 PL.
+See above - this is a normal Infantry class Heavy Weapon and will cost 1 PL. <br />
 Plasma Cannon <br />
 ? <br />
 Reaper Autocannon <br />
