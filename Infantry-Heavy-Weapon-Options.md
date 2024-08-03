@@ -41,7 +41,7 @@ Available Terminator Heavy Weapons: <br />
 Heavy Flamer <br />
 See above - this is a normal Infantry class Heavy Weapon and will cost 1 PL.
 Plasma Cannon <br />
-?
+? <br />
 Reaper Autocannon <br />
 Apocalpyse Profile: Range 36" A 2 SAP 8+ SAT 8+ - <br />
 Suggested Profile: Range 36" A 2 SAP 7+ SAT 8+ - <br />
