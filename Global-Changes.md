@@ -35,8 +35,8 @@ W 1 => W 2 - No change in Cost <br />
 W 2 => W 3 - +1 PL in Comparison <br />
 W 2 => W 4 - +1 PL in Comparison <br />
 W 3 => W 6 - +1 PL in Comparison <br />
-W 4 => W 6 - +2 PL in Comparison <br />
+W 4 => W 6 - +1 PL in Comparison <br />
 W 6 => W 8 - +2 PL in Comparison <br />
 W 6 => W 9 - +2 PL in Comparison <br />
-W 9 => W 12 - +3 PL in Comparison
+W 9 => W 12 - +3 PL in Comparison <br />
 Some units have Abilities that cost PL, but don't increase in effectiveness by a bigger Squad - We base the PL Base cost of those units on similiar Units without the Abilities.
