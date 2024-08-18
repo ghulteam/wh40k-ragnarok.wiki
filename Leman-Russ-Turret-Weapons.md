@@ -17,9 +17,5 @@ Twin Lascannon | Heavy | 48" | 2 | 10+ | 5+ |  (0PL)
 Leman Russ Conqueror (11PL)
 Conqueror Battle Cannon | Heavy | 48" | 2 | 7+ | 8+ |  (0PL)
 
-<!--EndFragment-->
-</body>
-</html>
-
 Leman Russ Stygies Vanquisher (11PL)
 Stygies Vanquisher Battle Cannon | Heavy | 72" | 1 | 9+ | 5+ | - (0PL)
