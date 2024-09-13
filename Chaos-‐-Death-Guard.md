@@ -4,7 +4,8 @@ Units that were changed down below.
 ## Units:
 
 ### HQ
-[Lord of Virulence](https://github.com/ghulteam/wh40k-ragnarok/wiki/Lord-of-Virulence)
+[Lord of Virulence](https://github.com/ghulteam/wh40k-ragnarok/wiki/Lord-of-Virulence) <br />
+[Chaos Lord](https://github.com/ghulteam/wh40k-ragnarok/wiki/Chaos-Lord)
 ### Troops
 [Plague Marines](https://github.com/ghulteam/wh40k-ragnarok/wiki/Plague-Marines)
 ### Elite
