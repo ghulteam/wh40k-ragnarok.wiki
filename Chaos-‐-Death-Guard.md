@@ -8,7 +8,7 @@ Units that were changed down below.
 ### Troops
 [Plague Marines](https://github.com/ghulteam/wh40k-ragnarok/wiki/Plague-Marines)
 ### Elite
-[Blightlord Terminators](https://github.com/ghulteam/wh40k-ragnarok/wiki/Blightlord-Terminators)
+[Blightlord Terminators](https://github.com/ghulteam/wh40k-ragnarok/wiki/Blightlord-Terminators) </ br>
 [Possessed](https://github.com/ghulteam/wh40k-ragnarok/wiki/Possessed)
 ### Fast Attack
 ### Heavy Support
