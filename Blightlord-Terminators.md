@@ -4,4 +4,4 @@ Has some Upgrades that are also affected by the Flamer changes.
 
 Was granted the Heavy Plague Weapon Option as an alternative to the other Heavy Weapons.
 
-With their low Movespeed of 4" they charge after deepstrike without help, will still be hard to shift with their Feel no Pain added to their High Wound count and good Save.
+With their low Movespeed of 4" they cannot charge after deepstrike without help, will still be hard to shift with their Feel no Pain added to their High Wound count and good Save.
