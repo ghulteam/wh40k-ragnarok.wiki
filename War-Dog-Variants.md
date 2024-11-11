@@ -1,7 +1,7 @@
 With their New Model Kit, the Chaos Knight Wardogs recieved new Bespoke Units for their Wardogs.
 The Unit Versions so far were renamed into "War Dog Executioner" for Two Autocannons and "War Dog Huntsman" for Melee Weapon + Meltacannon.
 
-Changes to the War Dog Squadron, instead of taking 3 War Dogs and choosing their Arms, people can now take their bespoke Variant.
+Changes to the War Dog Squadron, instead of taking 3 War Dogs and choosing their Arms you now take a Squad of a bespoke variant.
 (Not sure if I should readd a generic Wardog and just allow the Arm Choice for people that have no clue what Weapons result from the taken Named Variant.)
 
 New Weapons:
