@@ -3,6 +3,7 @@ Moved from the Legion choice of CSM to its own Faction. Tried to replicate what 
 ## Units:
 
 ### HQ
+[Chaos Lord](https://github.com/ghulteam/wh40k-ragnarok/wiki/Chaos-Lord)
 ### Troops
 [Khorne Berserkers](https://github.com/ghulteam/wh40k-ragnarok/wiki/Khorne-Berserkers) <br />
 ### Elite
