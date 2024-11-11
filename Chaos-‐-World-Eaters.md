@@ -3,7 +3,9 @@ Moved from the Legion choice of CSM to its own Faction. Tried to replicate what 
 ## Units:
 
 ### HQ
-[Chaos Lord](https://github.com/ghulteam/wh40k-ragnarok/wiki/Chaos-Lord)
+[Chaos Lord](https://github.com/ghulteam/wh40k-ragnarok/wiki/Chaos-Lord) <br />
+[Kharn the Betrayer](https://github.com/ghulteam/wh40k-ragnarok/wiki/Kharn-the-Betrayer) <br />
+[Lord Invocatus](https://github.com/ghulteam/wh40k-ragnarok/wiki/Lord-Invocatus) <br />
 ### Troops
 [Khorne Berserkers](https://github.com/ghulteam/wh40k-ragnarok/wiki/Khorne-Berserkers) <br />
 ### Elite
