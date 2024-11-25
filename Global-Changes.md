@@ -29,6 +29,7 @@ Effects that increase your maximum hand size add additional Assets to your hand,
 
 # Squad Size Cost Overhaul
 
+(This change was done before doubling up the points) <br />
 In playtesting it felt like big squads of units, like huge Space Marine Squads or giant Blobs of Daemons felt too good for too little cost, in comparison to smaller squads. If you can buy 1 20 man squad or 4 5 man squads for the same price, you are bound to loose units (and striking Power) with the smaller squads while the big Squad stays opperational longer, before loosing any effectivity. <br />
 Changes that were implemented to alot of units, when purchasing additional models for a unit - we mostly check for the wound count before and after the upgrade. <br />
 (Base W 1) W 1 => W 2 - No change in Cost <br />
