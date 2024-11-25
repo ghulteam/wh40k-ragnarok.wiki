@@ -40,3 +40,22 @@ Changes that were implemented to alot of units, when purchasing additional model
 (Base W 2) W 6 => W 8 - +2 PL in Comparison <br />
 (Base W 3) W 9 => W 12 - +2 PL in Comparison <br />
 Some units have Abilities that cost PL, but don't increase in effectiveness by a bigger Squad - We base the PL Base cost of those units on similiar Units without the Abilities.
+
+# Inferno Changes
+
+Added a rule, that you can shoot into your own melee combat with Inferno Weapons. <br />
+Should make the choice harder, what weapon option to take on Units / Tanks. Gives many dedicated melee Units a Heavy Weapon Option they might take.
+Makes some dedicated Inferno Weapon Units stronger. <br />
+Restricted by the Command you give the Unit (similiar to how Super-Heavy work).
+
+# Doubling of PL
+
+Well, the original PL don't leave much space to differentiate between units / weapons. We don't want to make the Jump straight to points, but having PL be ~ 1/10th of a Point opens up alot of wiggle room. 
+
+# No 3+ Save on normal Units
+
+As written, removed nearly every 3+ Save in the game, that is not on some special characters. Units were usually either compensated by a point drop, more Wounds or if the unit already had some feel no pain, added to this rule.
+
+# Big Titans lowered PL and Wounds
+
+Lowered the Big Titans Wound count and their PL by 20-30%, depending on the unit. Nothing felt like it could harm a Titan, not even a normal Titan. This makes Titans deadlier per PL spent while allowing them to be killed in a game.
