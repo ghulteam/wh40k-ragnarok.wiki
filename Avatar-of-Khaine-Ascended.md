@@ -1,3 +1,5 @@
+Ascended Version.
+
 Even the Eldar got new models! This Version tries to represent his new Model or his Forgeworld Version.
 
 The new Avatar model had his Wounds increased to 14 - so we upped his Apocalypse Wounds to 3.
