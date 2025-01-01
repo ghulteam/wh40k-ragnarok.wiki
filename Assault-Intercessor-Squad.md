@@ -1,8 +1,17 @@
-Intercessor with Melee Weapons.
+New Unit:
 
-Based their Profile on Intercessors. 
+Profile:
+Same Profile as normal Intercessors.
 
-Gave them "Astarted Chainswords" - A x3 Weaponsfor Melee.
-Gave them Heavy Bolt Pistols for Range - Bolt Rifles with 12" Range.
+Weapons:
+Switched the Melee Weapon to a x3 Chainsword.
+Switched the Ranged Weapon to a 12" Pistol. 
 
-Same PL as Intercessors, 6PL (per 5 models).
+Abilities:
+-
+
+Points: 
+Same PL as Intercessors, 12PL (per 5 models).
+
+Reasoning:
+They are Intercessors with Melee Weapons. They can deal more total damage, but only in Melee combat.
