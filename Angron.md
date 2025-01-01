@@ -1,17 +1,17 @@
-One of the Big Angrys.
+New Unit. <br />
+<br />
+Profile: <br />
+Magnus the Red with +1 to Save. <br />
+<br />
+Weapons: <br />
+Matched the style of Skarbrands weapons - 1 melee weapon with Destroyer, 1 melee weapon with x2 attacks. <br />
 
-I based him off the other Daemon Primarchs, disregarding part of the way his rules were written in regular 40k.
+Abilities: <br />
+Primarch of the World Eater: Re-Rolls for friendly WORLD EATERS in 8" (Khornes Number) <br />
+<br />
+To give him an own special rule, we take Reborn by Blood from World Eaters and give it to him. <br />
+Guliman has a comparable rule, where he comes back to live. Angrons Version lets you Deep Strike him when he comes back. <br />
 
-Profile: 
-Magnus the Red with +1 to Save.
+Point:<br />
+42PL, in the same point area as the other Daemon Primarchs <br />
 
-Weapons:
-Matched the Stlyle Skarbrand was given his weapons - 1 with Destroyer, 1 with double attacks. 
-This gives Angron more focus on Melee - but since the Daemon Primarchs are Titanic he only gets a bit more Damage, but can't do anything on range.
-
-Abilities:
-Primarch of the World Eater: Re-Rolls for friendly WORLD EATERS in 8" (Khornes Number)
-
-To give him an own special rule, we take Reborn by Blood from World Eaters and give it to him. Guliman has a comparable rule, where he comes back to live; the World Eater Version lets you Deep Strike.
-
-PL wise, I am a bit unsure. His 40k Version was given 18PL. In Apocalypse, with his Damage Output, Save and the chance to come back, I would place him slightly above his Brothers, at 21 PL.
