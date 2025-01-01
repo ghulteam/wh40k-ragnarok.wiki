@@ -1,3 +1,5 @@
+Ascended Variant.
+
 Like all other Ascended versions, the new Model dwarfs the old one in comparison. Compared to his older Version, Be'lakor had propably the biggest jump in Power in the regular game.
 Be'lakor had his Wounds upped to 3 (matching other Greater Daemons), his Leadership to 8 (matching other Greater Daemons).
 
