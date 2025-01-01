@@ -1,4 +1,4 @@
-Instead of Half Daemon Half Marine (Possessed) we get Half Daemon Half Cultists now. Amazing.
+New Unit.
 
 They have a bad save, many wounds and a feel no pain. They are Melee only.
 
