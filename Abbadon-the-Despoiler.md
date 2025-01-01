@@ -6,7 +6,7 @@ Added a ranged weapon, with a Bolter-Squad Profile.<br />
 Renamed his Weapons.<br />
 <br />
 Points:<br />
--15PL- 30PL<br />
+<s>15PL</s> 30PL<br />
 <br />
 Reasoning:<br />
 Mirroring of Gulliman to give Abbaddon something to do, when he is part of a detachement where he can't run into Melee.<br />
