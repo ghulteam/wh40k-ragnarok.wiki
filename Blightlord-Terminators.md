@@ -1,7 +1,17 @@
-Affected by the Marine Wound changes. Upped PL to 14 per 5 from 13 PL.
+Affected by Global Changes:
+[Space Marine Wound Changes](https://github.com/ghulteam/wh40k-ragnarok/wiki/Global-Changes#space-marine-wound-change)
+[Squad Size Cost Overhaul](https://github.com/ghulteam/wh40k-ragnarok/wiki/Global-Changes#squad-size-cost-overhaul)
+[Doubling of PL](https://github.com/ghulteam/wh40k-ragnarok/wiki/Global-Changes#doubling-of-pl)
+[Some Special Weapons are now Options](https://github.com/ghulteam/wh40k-ragnarok/wiki/Global-Changes#some-special-weapons-are-now-options)
+[Inferno Changes](https://github.com/ghulteam/wh40k-ragnarok/wiki/Global-Changes#inferno-changes)
 
-Has some Upgrades that are also affected by the Flamer changes.
+Additional Changes:
+-
 
-Was granted the Heavy Plague Weapon Option as an alternative to the other Heavy Weapons.
+Points:
+28PL for 5
+54PL for 10
 
-With their low Movespeed of 4" they cannot charge after deepstrike without help, will still be hard to shift with their Feel no Pain added to their High Wound count and good Save.
+Reasoning:
+No real changes here, upped their points for increased Wounds. Added some options like their heavy weapons.
+They are more tanky than normal terminators, but their reduced speed means they need help to reach combat after deep striking.
