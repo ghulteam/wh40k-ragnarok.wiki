@@ -9,8 +9,8 @@ Additional Changes:<br />
 Weapon Options added.<br />
 <br />
 Points:<br />
-<s>13</s>28PL for 5<br />
-<s>25</s>54PL for 10<br />
+<s>13</s> 28PL for 5<br />
+<s>25</s> 54PL for 10<br />
 <br />
 Reasoning:<br />
 No real changes here, upped their points for increased Wounds. Added some options like their heavy weapons.<br />
