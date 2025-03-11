@@ -6,4 +6,4 @@ Added a Transport Detachment, to enable the splitting of Transporter and Transpo
 <br />
 <br />
 Added a Ragnarok Detachment, that removes all Limits. This somewhat represents the way GW organises their Armys in 10th Edition and enables more flexible Detachements. You are only granted your faction Rule if you have atleast 3 different choices in the Ragnarok Detachment. <br />
-Suggestion would be to either use the older Detachment structure or the Ragnarok Detachment.
+Suggestion would be to either use the older Detachment structure or the Ragnarok Detachment for all players.
