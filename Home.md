@@ -7,8 +7,7 @@ What was done so far? <br />
 -Reorganised the Faction Cataloges and Librarys to a style I can work with better (Ongoing) <br />
 -Added new Datasheets (From 9th Edition, 10th Edition and Horus Heresy 2nd Edition) <br />
 -Updated Datasheets (New Options, "Ascended" Versions of newer Characters, Marine and Flamer changes) <br />
--Added Votan and World Eaters <br />
--Started to add new Detachements <br />
+-Added Votan, World Eaters and Emperor Children <br />
 
 I will try to add reasoning to everything I have done so far and for changes I will implement in the future.
 
