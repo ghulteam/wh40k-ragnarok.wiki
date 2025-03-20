@@ -34,12 +34,13 @@ In playtesting it felt like big squads of units, like huge Space Marine Squads o
 Changes that were implemented to alot of units, when purchasing additional models for a unit - we mostly check for the wound count before and after the upgrade. <br />
 (Base W 1) W 1 => W 2 - No change in Cost <br />
 (Base W 1) W 2 => W 3 - +1 PL in Comparison <br />
-(Base W 2) W 2 => W 4 - +1 PL in Comparison <br />
-(Base W 3) W 3 => W 6 - +1 PL in Comparison <br />
-(Base W 2) W 4 => W 6 - +1 PL in Comparison <br />
-(Base W 3) W 6 => W 9 - +1 PL in Comparison <br />
-(Base W 2) W 6 => W 8 - +2 PL in Comparison <br />
-(Base W 3) W 9 => W 12 - +2 PL in Comparison <br />
+(Base W 1) W 3 => W 4 - +1 PL in Comparison <br />
+(Base W 2) W 2 => W 4 - +2 PL in Comparison <br />
+(Base W 3) W 3 => W 6 - +2 PL in Comparison <br />
+(Base W 2) W 4 => W 6 - +2 PL in Comparison <br />
+(Base W 3) W 6 => W 9 - +2 PL in Comparison <br />
+(Base W 2) W 6 => W 8 - +4 PL in Comparison <br />
+(Base W 3) W 9 => W 12 - +4 PL in Comparison <br />
 Some units have Abilities that cost PL, but don't increase in effectiveness by a bigger Squad - We base the PL Base cost of those units on similiar Units without the Abilities.
 
 # Inferno Changes
