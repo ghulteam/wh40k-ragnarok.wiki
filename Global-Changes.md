@@ -61,3 +61,7 @@ As written, removed nearly every 3+ Save in the game, that is not on some specia
 # Big Titans lowered PL and Wounds
 
 Lowered the Big Titans Wound count and their PL by 20-30%, depending on the unit. Nothing felt like it could harm a Titan, not even a normal Titan. This makes Titans deadlier per PL spent while allowing them to be killed in a game.
+
+# First-Born and Primaris merged
+
+Increased the power of Infantry Space Marine Units to match the Primaris present in the original Files, increasing their Attacks in Melee and creating bespoke ranged weapons for them to use. Merged Primaris Version of Units with their First-Born Counterpart.
