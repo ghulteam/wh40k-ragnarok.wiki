@@ -13,10 +13,10 @@ Each player will construct a Command Asset Array consisting of 9 Command Asset C
         Miraculous Escape - Remove a blast marker from a unit
         Divine Intervention - Change a dice result to one of your choosing
         Tactical Flexibility - Change order for a detachment
-        Trophy Kill - Choose Super-Heavy or Warmaster - reroll all hits against that unit
+        Behind Enemy Lines - Remove an Out of Command marker
         Steady Sights - Double range for Aimed Fire detachment 
     Tactical
-        Behind Enemy Lines - Remove an Out of Command marker
+        Trophy Kill - Choose Super-Heavy or Warmaster - reroll all hits against that unit
         Demolitions - Blow up terrain
         Smite - Mind Bullets 
 
