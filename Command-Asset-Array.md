@@ -2,7 +2,7 @@
 
 Reasoning: Deckbuilding, tutoring, and drawing really slow the game down, especially when everyone min-maxes their drawing capability. Instead of a Command Asset Deck and Hand, these rules have players build 9 card Command Asset Arrays, which they activate using generated command points.
 
-Replace the contents of the “Command Assets” section on page 25 with the following:
+# Replace the contents of the “Command Assets” section on page 25 with the following:
 
 Command assets represent a wide variety of tactical ploys, strategic gambits, psychic powers and more, which you can use to affect the course of the battle. When mustering an army, each player must construct a Command Asset Array, and spends Command Points to play the Command Asset Cards in their Array.
 
@@ -51,7 +51,7 @@ Replace “C) Generate Command Assets” on page 28 with the following:
 
     In team games with an uneven number of players, the team with fewer players generates additional command points equal to the difference in the number of players. For instance, in a 5 vs 3 game, the team with 3 players would generate an additional 2 command points. Any command points generated in this way should be immediately allocated to one of the players on that team. 
 
-3. New Command Asset Cards
+# New Command Asset Cards
 
     Auxiliary Missile Systems
         You can only include this Command Asset in your Array if your army includes at least one Vehicle unit
@@ -59,11 +59,11 @@ Replace “C) Generate Command Assets” on page 28 with the following:
     Steady Sights
         This Command Asset can be used when you select a Detachment from your army to carry out an Aimed Fire Order, before any units in that Detachment make an action (excluding free actions) this phase. When used, all units in that detachment double the Range characteristic of their non-melee weapons. 
 
-Command Asset Card Errata
+# Command Asset Card Errata
 
     Change any card that references the “Command Asset Deck” to reference the “Command Asset Array” instead. 
 
-Banned Command Asset Cards
+# Banned Command Asset Cards
 
 Tutors e.g.
 Strategic Brilliance (don't work with the Array)
@@ -78,12 +78,12 @@ Minefield - Triggered by opponent activating with a specific order
 Other
 Hunter-Killer Missiles - replaced by Auxiliary Missile Systems 
 
-Limited Command Asset-Cards
+# Limited Command Asset-Cards
 
 Limited Command Asset Cards can only be used up to 1-time per player per round and cost 3 Command-points to be used:
  “Orbital Strike” style effects
 
-Datasheet Errata
+# Datasheet Errata
 
 Generating Additional Command Assets
 Any ability that generates additional command assets instead generates additional command points.
