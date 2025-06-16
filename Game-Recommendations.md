@@ -1,6 +1,6 @@
 The following recommendations are based on the FUNDAMEGAPOCALYPSE-Rules that were made to enable Apocalpyse to be played with a huge number of players.
 
-Recommendations:
+Recommendations: <br />
 Two Teams Maximum
 -The more Teams, the more Downtime per player. One advantage of Alternative Activation is that you don't have the huge Downtimes of I-Go-You-Go.
 
