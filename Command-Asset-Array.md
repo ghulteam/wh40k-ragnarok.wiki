@@ -14,11 +14,11 @@ Each player will construct a Command Asset Array consisting of 9 Command Asset C
         Divine Intervention - Change a dice result to one of your choosing
         Tactical Flexibility - Change order for a detachment
         Behind Enemy Lines - Remove an Out of Command marker
-        Steady Sights - Double range for Aimed Fire detachment 
+        Armour of Contempt - D12 for Saves for one unit 
     Tactical
         Trophy Kill - Choose Super-Heavy or Warmaster - reroll all hits against that unit
         Demolitions - Blow up terrain
-        Smite - Mind Bullets 
+        Steady Sights - Double range for Aimed Fire detachment
 
 Any or all Tactical Asset cards may be replaced by other Command Asset Cards, with the exception of Banned Command Asset Cards. For new players, or exceptionally big games, using the standard set may be preferable.
 
@@ -97,7 +97,7 @@ Tutor Abilities
 Any ability that uses a Tutor effect, can instead be used to use a Command Asset for 0CP total cost. You need the Command Asset in your Array to be able to use it.
 
 E.g. Master Psyker from Chief Librarian Tigurius:
-Master Psyker (old):
-Once per battle, at the end of the Orders phase, you can look through your Command Asset deck and draw either one Adeptus Astartes Command Asset of your choice that is a psychic power, or the Deny the Witch or Adamantium Will card. Add the drawn card to your hand, then shuffle the Command Asset deck and place it face down.
-Master Psyker (new):
-Once per battle, you may reduce the total CP cost of a Adeptus Astartes psychic power, "Deny the Witch" or "Adamantium Will" Command Asset to 0.
+    Master Psyker (old):
+        Once per battle, at the end of the Orders phase, you can look through your Command Asset deck and draw either one Adeptus Astartes Command Asset of your choice that is a psychic power, or the Deny the Witch or Adamantium Will card. Add the drawn card to your hand, then shuffle the Command Asset deck and place it face down.
+    Master Psyker (new):
+        Once per battle, you may reduce the total CP cost of a Adeptus Astartes psychic power, "Deny the Witch" or "Adamantium Will" Command Asset to 0.
