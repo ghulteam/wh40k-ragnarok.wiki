@@ -21,27 +21,11 @@ If there are Options that you think should be a chooseable upgrade - like always
 Created a new Detachement for Transport choices. It follows the same limitations as the other Support detachements (like Patrol Detachements) and allows you to place the Transports for a Detachement (including stuff like Land Raiders, that are not Dedicated Transports) into its own Detachement. <br />
 This way transports don't have to stick around after dropping off their "cargo" and can either drive off or stay and provide fire support, without causing command issues for a Melee Detachement.
 
-# Mentor Abilities
+# Tutor Abilities
 
 A couple of abilites allowed you to search your deck for a Command Asset once per game. Since we don't play with decks, these abilities were reworked. You may now (usually once per game) use a Command Asset for free. Could save you 1 CP, 2 CP or 3 CP, depending on how often you have used this Asset before this turn.
 At the same time, abilities that gave you Command Assets now usually give you Command Points. 
 Effects that increase your maximum hand size add additional Assets to your hand, that you loose when you loose the effect.
-
-# Squad Size Cost Overhaul
-
-(This change was done before doubling up the points) <br />
-In playtesting it felt like big squads of units, like huge Space Marine Squads or giant Blobs of Daemons felt too good for too little cost, in comparison to smaller squads. If you can buy 1 20 man squad or 4 5 man squads for the same price, you are bound to loose units (and striking Power) with the smaller squads while the big Squad stays opperational longer, before loosing any effectivity. <br />
-Changes that were implemented to alot of units, when purchasing additional models for a unit - we mostly check for the wound count before and after the upgrade. <br />
-(Base W 1) W 1 => W 2 - No change in Cost <br />
-(Base W 1) W 2 => W 3 - +1 PL in Comparison <br />
-(Base W 1) W 3 => W 4 - +1 PL in Comparison <br />
-(Base W 2) W 2 => W 4 - +2 PL in Comparison <br />
-(Base W 3) W 3 => W 6 - +2 PL in Comparison <br />
-(Base W 2) W 4 => W 6 - +2 PL in Comparison <br />
-(Base W 3) W 6 => W 9 - +2 PL in Comparison <br />
-(Base W 2) W 6 => W 8 - +4 PL in Comparison <br />
-(Base W 3) W 9 => W 12 - +4 PL in Comparison <br />
-Some units have Abilities that cost PL, but don't increase in effectiveness by a bigger Squad - We base the PL Base cost of those units on similiar Units without the Abilities.
 
 # Inferno Changes
 
