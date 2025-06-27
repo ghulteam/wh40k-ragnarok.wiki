@@ -1,1 +1,0 @@
-No big changes, added the Plasma Cannon as an right-arm option. (As it is included in the kit and in other rulesets).
